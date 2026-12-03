@@ -1,0 +1,35 @@
+[
+    {
+        "Lead ID":"LID001",
+        "Lead Name":"IT Spark Technology Pvt. Ltd.",
+        "Website":"http:\/\/www.itsparktechnology.com\/",
+        "Website Available":"Yes",
+        "Phone":"+91 91098 45654",
+        "Location":"4th Floor 418 Shekhar Central Manoramaganj, New Palasia, Indore, Madhya Pradesh 452001, India",
+        "Industry":"IT",
+        "Email":"",
+        "Source":"SerpAPI"
+    },
+    {
+        "Lead ID":"LID002",
+        "Lead Name":"Conative IT Solutions Pvt. Ltd.",
+        "Website":"https:\/\/conativeitsolutions.com\/",
+        "Website Available":"Yes",
+        "Phone":"+91 82697 88173",
+        "Location":"Office No. 608, 6th Floor, Airen Heights, Behind Pakiza Mall, Vijay Nagar, Scheme No 54, Indore, Madhya Pradesh 452010, India",
+        "Industry":"IT",
+        "Email":"hr@conative.in",
+        "Source":"SerpAPI"
+    },
+    {
+        "Lead ID":"LID003",
+        "Lead Name":"Softuition IT Solutions in Indore",
+        "Website":"https:\/\/softuitionitsolutions.com\/",
+        "Website Available":"Yes",
+        "Phone":"+91 78039 27245",
+        "Location":"407, Clerk Colony Rd, Nanda Nagar, Indore, Madhya Pradesh 452011, India",
+        "Industry":"IT",
+        "Email":"",
+        "Source":"SerpAPI"
+    }
+]
